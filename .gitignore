@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.vscode/
+*.log
+.DS_Store
+archives_PT/
+test_data/
+.mps
+.pptx
+.venv/
+venv/
+test_data/
+2_consumer_assam_PT_input_with_analysis.xlsx
+GO/
